@@ -1,20 +1,24 @@
-# 📚 Personal Book Library
+Simple Personal Library Management System - Allows adding, editing, deleting, and searching for books.
+✨ Features
 
-نظام بسيط لإدارة المكتبة الشخصية - يسمح بإضافة الكتب وتعديلها وحذفها والبحث فيها.
+    Add new books (title, author, genre, year, number of pages, cover image)
 
-## ✨ الميزات
+    Edit any book's data
 
-- إضافة كتب جديدة (العنوان، المؤلف، النوع، السنة، عدد الصفحات، صورة الغلاف)
-- تعديل بيانات أي كتاب
-- حذف كتاب مع نافذة تأكيد
-- البحث عن كتاب بالعنوان أو المؤلف
-- ترتيب الجدول حسب أي عمود
-- تصميم متجاوب باستخدام Bootstrap 5
+    Delete a book with a confirmation dialog
 
-## 🛠️ التقنيات المستخدمة
+    Search for a book by title or author
 
-- PHP
-- Bootstrap 5
-- HTML / CSS
-- Session (لتخزين البيانات مؤقتاً)
+    Sort the table by any column
 
+    Responsive design using Bootstrap 5
+
+🛠️ Technologies Used
+
+    PHP
+
+    Bootstrap 5
+
+    HTML / CSS
+
+    Session (for temporary data storage
